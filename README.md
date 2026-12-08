@@ -3,7 +3,6 @@
 **Higher-Order Hybrid Dynamics with LLM-Augmented Core Agents for Opinion Evolution Simulation**
 
 Wenbo Zhang · Kai Chen · Zhong Liu · Wenjie Tang  
-National University of Defense Technology · **AAAI 2027**
 
 <!-- When the paper and appendix are publicly available, replace these paths with their URLs or keep them if the files are in the repository.
 [Paper](docs/h2sim-paper.pdf) · [Technical Appendix](docs/h2sim-appendix.pdf)
@@ -51,13 +50,4 @@ H2Sim also had the lowest **1-Wasserstein distance (W₁)** and **Jensen–Shann
 
 On Charlie Hebdo, H2Sim used **2.44 million chat tokens**, compared with **7.12 million** for HiSim and **8.61 million** for FDE-LLM. This corresponds to reductions of **65.68%** and **71.59%**, respectively.
 
-## Citation
 
-```bibtex
-@inproceedings{zhang2027h2sim,
-  title     = {{H2Sim}: Higher-Order Hybrid Dynamics with {LLM}-Augmented Core Agents for Opinion Evolution Simulation},
-  author    = {Zhang, Wenbo and Chen, Kai and Liu, Zhong and Tang, Wenjie},
-  booktitle = {Proceedings of the AAAI Conference on Artificial Intelligence},
-  year      = {2027}
-}
-```
