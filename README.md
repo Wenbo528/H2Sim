@@ -51,3 +51,7 @@ H2Sim also had the lowest **1-Wasserstein distance (W₁)** and **Jensen–Shann
 On Charlie Hebdo, H2Sim used **2.44 million chat tokens**, compared with **7.12 million** for HiSim and **8.61 million** for FDE-LLM. This corresponds to reductions of **65.68%** and **71.59%**, respectively.
 
 
+See the repository files for the full paper and appendix.
+The full source code will be released soon.
+
+
